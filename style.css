@@ -1,0 +1,20 @@
+#movieResult{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.movie{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    padding: 30px 10px !important;
+    text-align: center;
+}
+.card img{
+    margin: 0 auto;
+    width: 200px !important;
+    height: 300px !important;
+    border-radius: 10px;
+}
